@@ -23,10 +23,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git://github.com/pristineio/passport-salesforce.git"
+    "url": "git+https://github.com/pristineio/passport-salesforce.git"
   },
   "bugs": {
-    "url": "git://github.com/pristineio/passport-salesforce/issues"
+    "url": "https://github.com/pristineio/passport-salesforce/issues"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
